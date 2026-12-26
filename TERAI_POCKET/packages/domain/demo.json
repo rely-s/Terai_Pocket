@@ -1,0 +1,12 @@
+{"today":"2026-12-25","incomeDate":"2027-01-04","rent":500000,"buffer":200000,"reserve":300000,"goal":2000000,"opening":{"Tunai":500000,"BCA":150000,"DANA":400000},"rows":[
+["Makan siang",25000,"Makanan","Tunai",25],
+["Bensin",50000,"Transportasi","Tunai",24],
+["Kopi susu",25000,"Makanan","DANA",23],
+["Honor desain",400000,"Pendapatan","BCA",22],
+["Buku kuliah",125000,"Belanja","DANA",20],
+["Belanja mingguan",150000,"Makanan","BCA",18],
+["Kereta",50000,"Transportasi","DANA",16],
+["Makan bersama",75000,"Makanan","Tunai",14],
+["Sewa kos",650000,"Hunian","BCA",10],
+["Internet",100000,"Tagihan","BCA",8],
+["Uang bulanan",1600000,"Pendapatan","BCA",1]]}

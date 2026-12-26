@@ -1,0 +1,14 @@
+# Agent instructions — Terai Pocket
+- Baca README dan dokumen fase terkait sebelum coding; 01 menentukan scope, 05–08 kontrak teknis, 09 security gate.
+- Jangan mengganti stack atau memperluas scope tanpa persetujuan. Jangan membuat ulang UI yang sudah disetujui.
+- Sebelum mengedit, inspeksi repo, branch, package versions dan file yang sudah ada. Beri rencana kecil; implementasi satu vertical slice; update 13_PROGRESS.md.
+- Jangan menganggap blueprint sebagai kode yang sudah berjalan. Mock/demo harus berlabel dan terisolasi dari data nyata.
+- API key hanya server, tidak NEXT_PUBLIC_ atau Flutter assets. Jangan commit .env, token, data transaksi nyata, prompt mentah, atau struk.
+- Gunakan integer rupiah, tanggal Asia/Jakarta, validasi Zod di server dan tipe Dart; seluruh uang dihitung engine/database, bukan LLM.
+- LLM tidak menerima kredensial, akses SQL, atau mutation tools. Draft harus dikonfirmasi pengguna sebelum commit. Tidak ada klaim berhasil sebelum server commit.
+- Wajib auth, owner scope dari token, RLS deny-by-default, idempotency, transaksi atomik, test isolasi akun. Tidak ada service role untuk request pengguna biasa.
+- AI unavailable => parser sederhana/manual dan laporan deterministik tetap bekerja; jangan kirim data ke provider alternatif tanpa persetujuan.
+- UI: clean premium, reusable components, responsive, accessible, loading/empty/error/offline/masked balance.
+- Jalankan lint, typecheck, unit, integration sesuai fase; laporkan yang gagal/belum diuji. Jangan menandai selesai berdasarkan screenshot semata.
+- Jangan overwrite migration yang sudah applied; buat migration berikutnya. Jangan men-deploy atau activate billing tanpa izin.
+- Setelah fase, beri ringkasan perubahan, command untuk menjalankan, test result, risiko, next step; berhenti di checkpoint.
